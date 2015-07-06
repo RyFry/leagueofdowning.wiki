@@ -1,7 +1,8 @@
 ![](http://i.imgur.com/BNIm5ov.png)
 
-#What is League of Downing?
+#Group Name: Land of Legends
+The group members are Ryan Lorey, Michael Cantu, Nathan Williamson, Manny Nguyen, and Richard Shin.
 
-League of Downing is our website for delivering information based on the PC game League of Legends. The site has three main areas of information: champions, players, and items. 
 
-The url for the site is leagueofdowning.me which takes you to the splash page which you can then access links to the champions, players, and items. From there you can go specifically to whichever one you would like. At the bottom of the splash page is a link to the about page for all of our team members.
+
+
