@@ -12,4 +12,4 @@ The body of the table is controlled by AngularJS as well, with an `ng-repeat` di
 
 ##A Note on Djano and AngularJS
 
-Note that because AngularJS and Django both make use of `{{ }}` to signify a variable, the values `{% verbatim %}` and `{% endverbatim %}` are used to notify Django that AngularJS should take over in filling in `{{ }}` brackets.
+Note that because AngularJS and Django both make use of `{{ }}` to signify a variable, the values `{% verbatim %}` and `{% endverbatim %}` are used to notify Django that AngularJS should take over in filling the `{{ }}` symbols.
