@@ -1,4 +1,2 @@
 ##The Unit Tests
-The unit tests we have so far are not supposed to actually be runnable, since we do not have a database to test them with, but we have made them as we are supposed to.
-
-The unit tests will make an API call and assert that the return value is exactly what we would expect to be getting back. These are coming from the models.py file and the tests are located in the tests.py file.
+The unit tests we have so far are not supposed to actually be runnable, since we do not have a database to test them with, but we have made them as we are supposed to. The tests are located in the tests.py file and consists of three tests for each of our three models. Each test does in fact return the expected value of a call from a sample data set and each test tests for the expected values in different ways, which strengthens our confidence that we will get the right values when we want certain information.
