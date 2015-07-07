@@ -7,7 +7,7 @@ Once inside the server you must navigate into the myvenv folder which is where a
 Once you are inside the server, and in the virtual environment then you have to navigate into the leagueofdowning folder which contains all the files we need to run and the folder that is linked to our github repo.
 
 ##Updating the files
-Once you are in this folder, it is good practice to do a git pull so you can update all the files on the server with anything anyone might have updated on the github. This way you have the most up to date files to use. 
+Once you are in this folder, it is good practice to do a git pull so you can update all the files on the server with anything anyone might have updated on the github. This way you have the most up to date files to use. Inside this folder you will find an app folder which is the folder where our project files our located, and is the name of the project we specified when we created one in django with `django-admin startproject app`
 
 ##Starting the Server
 In order to start the server to allow users to navigate the website online, you have to do two steps. The first step is to open port 80 to allow people to connect to the site. You do this by typing the command `sudo ufw allow 80`
