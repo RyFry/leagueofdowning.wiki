@@ -1,6 +1,6 @@
 ##Adding a new page
 
-In order to add a new html page to the website, you first have to specify a view type. Navigate to the app folder and open up the urls.py file, and under patterns add a new pattern for the type of webpage you are trying to add. For example `url(r'^about', views.about, name='about'),` would make an about page, where you can replace the word about with whatever type of page you wanna create.
+In order to add a new html page to the website, you first have to specify a view type. Navigate to the app folder and open up the urls.py file, and under patterns add a new pattern for the type of webpage you are trying to add. For example `url(r'^about', views.about, name='about'),` would make an about page, where you can replace the word "about" with whatever type of page you want to create.
 
 Then you open up the views.py file, and this is where you add your html file to be displayed upon a certain request. For example:
 ```
