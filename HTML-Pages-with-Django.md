@@ -28,4 +28,4 @@ in the associated function in `views.py`. This will replace the content in the `
 We used Bootstrap on the static webpages to make them look nice and clean on desktop and mobile. At the moment we are using the `bootstrap.min.css` template which is available online to format our pages. We will customize it further as the project goes on. The table pages listing all the static pages (such as [this page](http://leagueofdowning.me/champions)) were made using [AngularJS](https://github.com/RyFry/leagueofdowning/wiki/Interactive-Tables-Using-AngularJS).
 
 ## Setting paths
-If for any reason you get a pathing error about not being able to find your files, you want to edit the settings.py file which is located in the main github folder under the leagueofdowning folder. 
+If for any reason you get a pathing error about not being able to find your files, you want to edit the `settings.py` file which is located in the `leagueofdowning` directory. 
