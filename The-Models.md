@@ -14,7 +14,7 @@ Items can be linked to champions because certain items are more suited for certa
 
 ## Players
 
-League of Legends is associated with Esports and has its own competitive scene. Players form teams that win their way to the League Championship Series(LCS). Players that compete in the LCS are tracked just like in the more common sports associations. The information being tracked from each player consists of all sorts of in-game data, such as most played champions, average in-game statistics, and game records.
+League of Legends is associated with Esports and has its own competitive scene. Players form teams that win their way to the League Championship Series (LCS). Players that compete in the LCS are tracked just like in the more common sports associations. The information being tracked from each player consists of all sorts of in-game data, such as most played champions, average in-game statistics, and game records.
 
 Players can link to the champions that they play in the competitive scene. Players can also be linked from champions that have been played by certain professionals.
 
