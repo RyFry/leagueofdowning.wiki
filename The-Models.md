@@ -1,1 +1,19 @@
-Good documentation of the models goes here
+![](http://yuml.me/19036420)
+
+## Champions
+
+Champions are the player-controlled characters in League of Legends. Players use their champions to interact with other players as well as their environment. There are many different champions that a player can choose to be and the pool of champions only gets bigger as time passes. Currently, there are 125 champions to choose from and each are very unique in what they have to offer. Champions can be categorized in several ways, such as what roles they can fulfill and what lanes they typically belong to.
+
+Champions can be linked to players that have played that champion in their professional careers. Players can also show the champions that they have played and can link to each of those champions. Champions also  link to items because they have typical sets of items that they are associated with. Champions can be accessed through items too since some items are more tailored to certain champions.
+
+## Items
+
+Items are enhancements that a player may purchase for their champion to get stronger as the game progresses. They are bought with gold, the in-game currency, which can be granted in many different ways. There are currently 188 items but items are constantly getting changed, added, and removed so this number changes frequently. Each item is unique and gives different enhancements to the champion, which is why there are so many different possible builds a player can use. 
+
+Items can be linked to champions because certain items are more suited for certain champions. Items can also be accessed through champions because some champions may use a certain item. 
+
+## Players
+
+League of Legends is associated with Esports and has its own competitive scene. Players form teams that win their way to the League Championship Series(LCS). Players that compete in the LCS are tracked just like in the more common sports associations. The information being tracked from each player consists of all sorts of in-game data, such as most played champions, average in-game statistics, and game records.
+
+Players can link to the champions that they play in the competitive scene. Players can also be linked from champions that have been played by certain professionals.
