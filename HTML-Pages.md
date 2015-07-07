@@ -4,12 +4,9 @@ In order to add a new html page to the website, you first have to specify a view
 
 Then you open up the views.py file, and this is where you add your html file to be displayed upon a certain request. For example:
 ```
-    def about(request):
-
+def about(request):
     template = loader.get_template('app/about.html')
-
     context = RequestContext(request, {})
-
     return HttpResponse(template.render(context))
 ```
 is how you would add a block for about.html. You change it to whatever you named your request in the urls file before and now your new webpage would appear at whatever you specified as the name, in this case leagueofdowning.me/about/
