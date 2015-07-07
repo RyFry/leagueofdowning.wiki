@@ -17,3 +17,10 @@ Items can be linked to champions because certain items are more suited for certa
 League of Legends is associated with Esports and has its own competitive scene. Players form teams that win their way to the League Championship Series(LCS). Players that compete in the LCS are tracked just like in the more common sports associations. The information being tracked from each player consists of all sorts of in-game data, such as most played champions, average in-game statistics, and game records.
 
 Players can link to the champions that they play in the competitive scene. Players can also be linked from champions that have been played by certain professionals.
+
+## Models.py
+The models.py file we have is what would be listening on our server for requests and would be returning information based on what is requested. The models file currently has returns for each of the champions, items, and players.
+
+A champion will currently consist of: champion_name, champion_role, champion_lane, champion_counters, champion_items, champion_abilities. 
+A player will currently consist of: player_name, player_age, player_position, total_wins, season_wins, season_losses, team_name, average_kda, average_gold_match, average_gold_total, pref_champions.
+An item will currently consist of: item_name, item_stats, item_cost, item_stats, item_recipe.
