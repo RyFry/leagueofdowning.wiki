@@ -1,1 +1,1 @@
-Good documentation of the API goes here
+REST is an architectual style that uses HTTP calls for communication between the client and server. 
