@@ -6,10 +6,10 @@ The apiary itself handles requests for each of our three models: champions, item
 
 ##Champions
 ###Single Champion
-To retrieve a champion you will send a request for a single champion. The information you receive will be `champion_name`, `piture`, `abilities` (which has a dictionary of information on abilities for `q`, `w`, `e`, `r`), `picture_q`, `picture_w`, `picture_e`, `picture_r`, and `response_uri`.
+To retrieve a champion you will send a request for a single champion. The information you receive will be `champion_name`, `champion_role`, `champion_lane`, champion_counters`, `champion_items`, `picture`, `abilities` (which has a dictionary of information on abilities for `q`, `w`, `e`, `r`), `picture_q`, `picture_w`, `picture_e`, `picture_r`, and `response_uri`.
 
 ###List/Group Champions
-To retreive a list or group of champions, you specify the start and end of the query and then you will receive a list of champions, each containing the fields of a champion which are: `champion_name`, `piture`, `abilities` (which has a dictionary of information on abilities for `q`, `w`, `e`, `r`), `picture_q`, `picture_w`, `picture_e`, `picture_r`, and `response_uri`.
+To retreive a list or group of champions, you specify the start and end of the query and then you will receive a list of champions, each containing the fields of a champion which are: `champion_name`, `champion_role`, `champion_lane`, champion_counters`, `champion_items`, `picture`, `abilities` (which has a dictionary of information on abilities for `q`, `w`, `e`, `r`), `picture_q`, `picture_w`, `picture_e`, `picture_r`, and `response_uri`.
 
 
 ##Players
