@@ -19,7 +19,9 @@ In order to make adding information about a champion, player, or item, we create
 </h1>
 ```
 We can replace the content in the `h1` tag by doing something like 
+
 `context = RequestContext(request, {"champion_name" : "Dr. Mundo"})`
+
 This will replace the content in the `h1` tag with `Dr. Mundo` dynamically, allowing us to make a webpage for each champion without making separate HTML files. You can edit the `urls.py` file as above to create a specific webpage for the given champion, player, or item.
 
 ##Bootstrap and AngularJS
