@@ -2,7 +2,7 @@
 REST is an architectual style that uses HTTP calls for communication between the client and server. Our API at this point doesn't actually work, since we do not have a database, but it is created and ready to use for our next phase when we have our database set up. The link to the API can be found [here](http://docs.leagueofdowningapi.apiary.io/#) and we have our apib file in the repo.
 
 ##The Apiary
-The apiary itself handles requests for each of our three models: champions, items, and players. Each request to receive information about each will return the information that each of our html pages currently have. We have methods for retreiving information for a group of champions, or a single champion. This works for the other models as well.
+The apiary itself handles requests for each of our three models: champions, items, and players. Each request to receive information about each model will return information of the html pages we currently have. We have methods for retrieving information for a group of champions, or a single champion. This works for the other models as well.
 
 ##Champions
 ###Single Champion
@@ -25,4 +25,3 @@ To retrieve a players you will send a request for a single item. The information
 
 ###List/Group Items
 To retreive a list or group of items, you specify the start and end of the query and then you will receive a list of items, each containing the fields of a champion which are: `item_name`, `stats`, `Description`, `cost`, `recipe`, and `item_picture`.
-
