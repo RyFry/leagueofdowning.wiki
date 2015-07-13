@@ -2,7 +2,7 @@
 
 ## Champions
 
-Champions are the player-controlled characters in League of Legends. Players use their champions to interact with other players as well as their environment. There are many different champions that a player can choose to be and the pool of champions only gets bigger as time passes. Currently, there are 125 champions to choose from and each are very unique in what they have to offer. Champions can be categorized in several ways, such as what roles they can fulfill and what lanes they typically belong to.
+Champions are the player-controlled characters in League of Legends. Players use their champions to interact with other players as well as their environment. There are many different champions that a player can choose to be and the pool of champions only gets bigger as time passes. Currently, there are 126 champions to choose from and each are very unique in what they have to offer. Champions can be categorized with other champions in several ways, such as what roles they can fulfill, but no two champions are even close to identical since each champion has a set of abilities that no other champion has.
 
 Champions can be linked to players that have played that champion in their professional careers. Players can also show the champions that they have played and can link to each of those champions. Champions also  link to items because they have typical sets of items that they are associated with. Champions can be accessed through items too since some items are more tailored to certain champions.
 
