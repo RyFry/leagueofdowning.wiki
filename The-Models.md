@@ -1,4 +1,4 @@
-![](http://yuml.me/9c904f1a)
+![](http://yuml.me/7fd58229)
 
 ## Champions
 
