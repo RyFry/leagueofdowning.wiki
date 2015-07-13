@@ -1,0 +1,13 @@
+##League of Legends API
+The League of Legends [website](https://developer.riotgames.com/api/methods) provides us with a fully functional API in order to get all the information we need for our champions and for our items. You have to log in with your League of Legends account in order to receive an API key. The key is linked to your account and you are limited on the number of requests you can make. They offer an alternative that we used called `ddragons` which hosts static information that we would want for the champions and items. This is what we ended up using for our data scraping. With this we are allowed unlimited requests to their API, however once we scrape the data into our own json files and put in our database we won't need to keep making requests all the time anyway. The way we would load a json file with all the items in it for example would require a call like this: 
+```
+item_info = urlopen(itemsurl).info()
+raw_items = urlopen(itemsurl).read().decode(item_info.get_content_charset('utf8'))
+items = json.loads(raw_items)  
+```
+
+##LoLeSports API
+For the player information we wanted, we accessed the API provided by the League of Legends esports [website](http://na.lolesports.com/api/swagger) which is named `Swagger`. Their API doesn't have any sort of key access requirements, even though it is tied to the League of Legends main website. This proved to be an issue as when we made requests to their pages, the requests were considered `403 Forbidden`. So to get around this, we had to load their json like this `json.loads(requests.get(url).text)` as opposed to the way we were able to open from the League of Legends API. Once we got around this issue we were able to access all the information we needed by doing multiple calls to their API, as a lot of their player data was spread out across multiple different API requests.
+
+##Scraping
+Once we had the json files from our requests we had to extract the actual information that we wanted. Each json came with extra information that was not anything we desired or wanted in our database. So we had to write some python code to go through each json for all our models, and add to new json file only the fields that we desired. This proved to be quite a bit of work since there was a lot of nesting of lists and dictionaries for the champions json request. Once we had the new dictionaries built in python of what we actually wanted from their requests we just did a json dump to an output file for each of the items, players, and champions. These are used to then fill out our database.
