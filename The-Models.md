@@ -1,4 +1,4 @@
-![](http://yuml.me/7fd58229)
+![](http://yuml.me/9c2a90e3)
 
 ## Champions
 
@@ -19,10 +19,11 @@ League of Legends is associated with Esports and has its own competitive scene. 
 Players can link to the champions that they play in the competitive scene. Players can also be linked from champions that have been played by certain professionals.
 
 ## Models.py
+
 The models.py file we have is what would be listening on our server for requests and would be returning information based on what is requested. The models file currently has returns for each of the champions, items, and players.
 
 A champion will currently consist of: champion_id, champion_name, champion_role, champion_title, champion_lore, champion_image, champion_passive_name, champion_passive_image, champion_passive_description, champion_q_name, champion_q_image, champion_q_description, champion_w_name, champion_w_image, champion_w_description, champion_e_name, champion_e_image, champion_e_description, champion_r_name, champion_r_image, champion_r_description, and champion_champion_to_item.
 
-A player will currently consist of: player_id, player_first_name, player_last_name, player_ign, player_bio, player_image, player_role, player_kda, player_gpm, player_total_gold, player_games_played, and player_player_to_champion.
+A player will currently consist of: player_id, player_first_name, player_last_name, player_team_name, player_ign, player_bio, player_image, player_role, player_kda, player_gpm, player_total_gold, player_games_played, and player_player_to_champion.
 
 An item will currently consist of: item_id, item_name, item_description, item_base_gold, item_sell_gold, item_total_gold, and item_image.
