@@ -55,13 +55,13 @@ We used [SQLAlchemy](http://www.sqlalchemy.org/)'s ORM in order to manage the ta
 
 ### Getting Around SQLAlchemy's Primary Key
 
-SQLAlchemy by default adds an auto-incrementing sequence to a `Integer` primary key that you place on a particular table (SQLAlchemy complains if a primary key is not defined, as it should). So, the first row you add to a table will have a primary key value of 1, the next row added will have a value of 2, etc. This behavior is not ideal for our purposes since the League of Legends API provides us with `Item`, `Champion`, AND `Player` ID's that are used internally (and shared across the different sources, so using them to connect with each other is convenient). To get around this we created an `id` column on each of the tables to be the primary key, but we don't use the `id` column. Instead, we use a second column (`champion_id`, `item_id`, etc.) that we set to be `UNIQUE` in the database. This allows us to manually set the *actual* ID that we want to use rather than using an auto-incrementing `id`. Setting these values to be `UNIQUE` can either be done directly in the database by executing a command similar to this command in the `psql` prompt:
+SQLAlchemy by default adds an auto-incrementing sequence to any `Integer` primary key placed on a particular table (SQLAlchemy complains if a primary key is not defined, as it should). So, the first row added to a table will have a primary key value of 1, the next row added will have a value of 2, etc. This behavior is not ideal for our purposes since the League of Legends API provides us with `Item`, `Champion`, AND `Player` ID's that are used internally (and shared across the different sources, so using them to connect with each other is convenient). To get around this we created an `id` column on each of the tables to be the primary key, but we do not use the `id` column. Instead, we use a second column (`champion_id`, `item_id`, etc.) that we set to be `UNIQUE` in the database. This allows us to manually set the *actual* ID that we want to use rather than using an auto-incrementing `id`. Setting these values to be `UNIQUE` can either be done directly in the database by executing a command similar to this command in the `psql` prompt:
 
 ```
 ALTER TABLE "Champion" ADD UNIQUE (champion_id);
 ```
 
-or by setting an attribute `unique=True` when defining the column in the SQLAlchemy file. Note that you must connect to the database using the process described above.
+or by setting an attribute `unique=True` when defining the column in the SQLAlchemy file. Note that it is necessary to first connect to the database using the process described above.
 
 ### Using SQLAlchemy to Model the Database Schema
 
@@ -84,9 +84,9 @@ class Item (Base) :
       return ("...") % (...)
 ```
 
-Here, the first `...` represents any of the any additional attributes that you may have in your database. The `...` in quotes is some string representation of your table that you may choose and the third `...` is however may replacements you need to make in your formatted string (Note that the third `...` is not necessary if you use string concatenation instead of a formatted string).
+Here, the first `...` represents the additional attributes that we have in our database. The `...` in quotes is a string representation of the table that we chose and the third `...` is however many replacements needed in the formatted string (Note that the third `...` is not necessary if string concatenation is used instead of a formatted string).
 
-The important parts here are that the `Item` class must inherit from `Base`, which we have defined as the return value of `declarative_base()`. This lets SQLAlchemy register the class as a table in what is called the `metadata` (an attribute of `Base` that keeps track of the tables). Each class that extends `Base` needs to have also defined a `__tablename__`. This tells SQLAlchemy what the table in called in the actual database that you are connecting to.
+The important parts here are that the `Item` class must inherit from `Base`, which we have defined as the return value of `declarative_base()`. This lets SQLAlchemy register the class as a table with what is called the `metadata` (an attribute of `Base` that keeps track of the tables). Each class that extends `Base` needs to have defined a `__tablename__`. This tells SQLAlchemy what the table is called in the actual database.
 
 You can see the `id` column that we described above as well as the "ID" that we chose to be a UNIQUE, NOT NULL column in the table.
 
@@ -102,13 +102,13 @@ engine = create_engine ('postgresql://postgres:password@localhost/leagueofdownin
 Session = sessionmaker(bind=engine)
 session = Session()
 
-<do what you want>
+<do what we want>
 
 session.close()
 ```
 
-This connects to the database by creating an engine, then creates a session on the database, allows you to do whatever you want to the database (as long as the user you are connecting as has the appropriate permissions **on the database**), and then closes the session.
+This connects to the database by creating an engine, then creates a session on the database, allows us to do whatever we want to the database (as long as the user we are connecting as has the appropriate permissions **on the database**), and then closes the session.
 
-The `<do what you want>` can be anything from `insert()`ing rows into tables, `update()`ing rows in the table, or even `delete()`ing rows from a table.
+The `<do what we want>` can be anything from `insert()`ing rows into tables, `update()`ing rows in the table, or even `delete()`ing rows from a table. We do not do any deletes since our scraped data is static, but it may be necessary to insert more rows at some point.
 
 Fine grain tuning the column properties (i.e. removing/adding columns from/to a table) or constraints on columns (i.e. making a column `UNIQUE` or `NON NULL`) using SQLAlchemy is not ideal, and as such it best to use the methods described above to directly connect to the database using `psql`.
