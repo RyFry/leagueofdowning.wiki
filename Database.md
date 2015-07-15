@@ -19,7 +19,7 @@ Type "help" for help.
 postgres=#
 ```
 
-To connect to the database that we are using we type
+To connect to the database that we are using we type:
 
 ```
 postgres=# \connect leagueofdowning
