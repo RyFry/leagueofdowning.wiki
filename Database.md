@@ -98,7 +98,7 @@ To connect to the database using SQLAlchemy, we do:
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
 
-engine = create_engine ('postgresql://postgres:password@localhost/leagueofdowning')
+engine = create_engine('postgresql://postgres:pw@localhost/leagueofdowning')
 Session = sessionmaker(bind=engine)
 session = Session()
 
@@ -107,7 +107,7 @@ session = Session()
 session.close()
 ```
 
-This connects to the database by creating an engine, then creates a session on the database, allows us to do whatever we want to the database (as long as the user we are connecting as has the appropriate permissions **on the database**), and then closes the session.
+This connects to the database by creating an engine using the `postgres` user and the `postgres` user's password (which here is replaced with `pw`), then creates a session on the database, allows us to do whatever we want to the database (as long as the user we are connecting as has the appropriate permissions **on the database**), and then closes the session.
 
 The `<do what we want>` can be anything from `insert()`ing rows into tables, `update()`ing rows in the table, or even `delete()`ing rows from a table. We do not do any deletes since our scraped data is static, but it may be necessary to insert more rows at some point.
 
