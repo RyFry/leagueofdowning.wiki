@@ -61,6 +61,54 @@ SQLAlchemy by default adds an auto-incrementing sequence to a primary key that y
 ALTER TABLE "Champion" ADD UNIQUE (champion_id);
 ```
 
-or by setting an attribute `unique=True` when defining the column in the SQLAlchemy file. Note that you must connect to the database using the process described [above](#Connecting to the Database)
+or by setting an attribute `unique=True` when defining the column in the SQLAlchemy file. Note that you must connect to the database using the process described above.
 
 ### Using SQLAlchemy to Model the Database Schema
+
+Let's look at how we model the `Item` table. We do this using a class that extends something in SQLAlchemy called the `declarative_base()`.
+
+```
+from sqlalchemy import Column, Integer, String, Float
+from sqlalchemy.ext.declarative import declarative_base
+
+Base = declarative_base()
+
+class Item (Base) :
+   __tablename__ = "Item"
+
+   id = Column(Integer, primary_key=True)
+   item_id = Column(Integer, unique=True, nullable=False)
+   name = Column(String, nullable=False)
+   ...
+   def __repr__ (self) :
+      return ("...") % (...)
+```
+
+Here, the first `...` represents any of the any additional attributes that you may have in your database. The `...` in quotes is some string representation of your table that you may choose and the third `...` is however may replacements you need to make in your formatted string (Note that the third `...` is not necessary if you use string concatenation instead of a formatted string).
+
+The important parts here are that the `Item` class must inherit from `Base`, which we have defined as the return value of `declarative_base()`. This lets SQLAlchemy register the class as a table in what is called the `metadata` (an attribute of `Base` that keeps track of the tables). Each class that extends `Base` needs to have also defined a `__tablename__`. This tells SQLAlchemy what the table in called in the actual database that you are connecting to.
+
+You can see the `id` column that we described above as well as the "ID" that we chose to be a UNIQUE, NOT NULL column in the table.
+
+### Connecting to the Database Using SQLAlchemy
+
+To connect to the database using SQLAlchemy, we do:
+
+```
+from sqlalchemy import create_engine
+from sqlalchemy.orm import sessionmaker
+
+engine = create_engine ('postgresql://postgres:password@localhost/leagueofdowning')
+Session = sessionmaker(bind=engine)
+session = Session()
+
+<do what you want>
+
+session.close()
+```
+
+This connects to the database by creating an engine, then creates a session on the database, allows you to do whatever you want to the database (as long as the user you are connecting as has the appropriate permissions **on the database**), and then closes the session.
+
+The `<do what you want>` can be anything from `insert()`ing rows into tables, `update()`ing rows in the table, or even `delete()`ing rows from a table.
+
+Fine grain tuning the column properties (i.e. removing/adding columns from/to a table) or constraints on columns (i.e. making a column `UNIQUE` or `NON NULL`) using SQLAlchemy is not ideal, and as such it best to use the methods described above to directly connect to the database using `psql`.
