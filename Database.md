@@ -88,7 +88,7 @@ Here, the first `...` represents the additional attributes that we have in our d
 
 The important parts here are that the `Item` class must inherit from `Base`, which we have defined as the return value of `declarative_base()`. This lets SQLAlchemy register the class as a table with what is called the `metadata` (an attribute of `Base` that keeps track of the tables). Each class that extends `Base` needs to have defined a `__tablename__`. This tells SQLAlchemy what the table is called in the actual database.
 
-You can see the `id` column that we described above as well as the "ID" that we chose to be a UNIQUE, NOT NULL column in the table.
+You can see the `id` column that we described above as well as the "ID" that we chose to be a `UNIQUE`, `NOT NULL` column in the table.
 
 ### Connecting to the Database Using SQLAlchemy
 
@@ -111,4 +111,4 @@ This connects to the database by creating an engine using the `postgres` user an
 
 The `<do what we want>` can be anything from `insert()`ing rows into tables, `update()`ing rows in the table, or even `delete()`ing rows from a table. We do not do any deletes since our scraped data is static, but it may be necessary to insert more rows at some point.
 
-Fine grain tuning the column properties (i.e. removing/adding columns from/to a table) or constraints on columns (i.e. making a column `UNIQUE` or `NON NULL`) using SQLAlchemy is not ideal, and as such it best to use the methods described above to directly connect to the database using `psql`.
+Fine grain tuning the column properties (i.e. removing/adding columns from/to a table) or constraints on columns (i.e. making a column `UNIQUE` or `NOT NULL`) using SQLAlchemy is not ideal, and as such it best to use the methods described above to directly connect to the database using `psql`.
