@@ -25,7 +25,7 @@ To connect to the database that we are using we type:
 postgres=# \connect leagueofdowning
 ```
 
-where `leagueofdowning` is the name of our database (Note that you see all databases on your database server by typing `\list` at any time, even after connecting to a database). To make sure that we are connected to the right database, we can check to make sure that all the tables in the database match what we expect by typing:
+where `leagueofdowning` is the name of our database (Note that by typing `\list` at any time, even after connecting to a database, will list all databases on the database server). To make sure that we are connected to the right database, we can check to make sure that all the tables in the database match what we expect by typing:
 
 ```
 postgres=# \dt
