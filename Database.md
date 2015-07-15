@@ -51,7 +51,7 @@ postgres=# \q
 
 Our database has four tables: `Champions`, `Items`, `Players`, `ChampionsToItems`, the latter of which creates a many-to-many relationship from `Champions` to `Items` on each champion's recommended items (i.e. a champion has many recommended items, and each item can be recommended for many champions).
 
-We used [SQLAlchemy](http://www.sqlalchemy.org/)'s ORM in order to manage the tables and add items to the tables using our scraped data, as well as for creating initial skeleton of the tables (Some columns and constraints were added at a later time using the `psql` prompt).
+We used [SQLAlchemy](http://www.sqlalchemy.org/)'s ORM in order to manage the tables and add items to the tables using our scraped data, as well as for creating an initial skeleton for the tables (Some columns and constraints were added at a later time using the `psql` prompt).
 
 ### Getting Around SQLAlchemy's Primary Key
 
