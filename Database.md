@@ -4,13 +4,13 @@ We used a PostgreSQL database as our database. To install the database, we follo
 
 ### Connecting to the Database
 
-To connect to the database, we must run the `psql` command under the `postgres` user (the admin for the database) by running the command:
+To connect to the database, we run the `psql` command under the `postgres` user (the admin for the database) by running the command:
 
 ```
 sudo -u postgres psql
 ```
 
-After entering the password for the current user (which must be a `sudo`er), you will be greeted with:
+After entering the password for the current user (which must be a `sudo`er), we are greeted with:
 
 ```
 psql (9.3.9)
