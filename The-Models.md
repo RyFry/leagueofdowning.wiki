@@ -1,4 +1,4 @@
-![](http://yuml.me/7ed891e3)
+![](http://yuml.me/bcf0bd1f)
 
 ## Champions
 
@@ -24,6 +24,6 @@ The models.py file we have is what would be listening on our server for requests
 
 A champion will currently consist of: champion_id, champion_name, champion_role, champion_title, champion_lore, champion_image, champion_passive_name, champion_passive_image, champion_passive_description, champion_q_name, champion_q_image, champion_q_description, champion_w_name, champion_w_image, champion_w_description, champion_e_name, champion_e_image, champion_e_description, champion_r_name, champion_r_image, champion_r_description, and champion_recommended_items.
 
-A player will currently consist of: player_id, player_first_name, player_last_name, player_team_name, player_ign, player_bio, player_image, player_role, player_kda, player_gpm, player_total_gold, and player_games_played.
+A player will currently consist of: player_id, player_first_name, player_last_name, player_team_name, player_ign, player_bio, player_image, player_role, player_kda, player_gpm, player_total_gold, player_games_played, and most_played_champions.
 
-An item will currently consist of: item_id, item_name, item_description, item_base_gold, item_sell_gold, item_total_gold, and item_image.
+An item will currently consist of: item_id, item_name, item_description, item_base_gold, item_sell_gold, item_total_gold, item_image, from_items, and into_items.
