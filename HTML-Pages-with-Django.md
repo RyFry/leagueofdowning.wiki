@@ -1,6 +1,6 @@
 ##Adding a new page
 
-In order to add a new webpage to the website, you first have to specify a view type. Navigate to the `app` directory and open up the `urls.py` file, and under patterns add a new pattern for the type of webpage you are trying to add. For example `url(r'^about', views.about, name='about')`, would make an about page with the url `leagueofdowning.me/about`, where you can replace the word `about` with whatever page you want to create.
+In order to add a new webpage to the website, you first have to specify a view type. Navigate to the `app` directory and open up the `urls.py` file, and under patterns add a new pattern for the type of webpage you are trying to add. For example `url(r'^about', views.about, name='about')`, would make an about page with the url `leagueofdowning.link/about`, where you can replace the word `about` with whatever page you want to create.
 
 Then you open up the `views.py` file (in the same directory), and this is where you add your HTML file to be displayed upon a certain request. For example:
 ```
@@ -25,7 +25,7 @@ We can replace the content in the `h1` tag by doing something like
 in the associated function in `views.py`. This will replace the content in the `h1` tag with `Dr. Mundo` dynamically, allowing us to make a webpage for each champion without making separate HTML files. You can edit the `urls.py` file as above to create a specific webpage for the given champion, player, or item.
 
 ##Bootstrap and AngularJS
-We used Bootstrap on the static webpages to make them look nice and clean on desktop and mobile. At the moment we are using the `bootstrap.min.css` template which is available online to format our pages. We will customize it further as the project goes on. The table pages listing all the static pages (such as [this page](http://leagueofdowning.me/champions)) were made using [AngularJS](https://github.com/RyFry/leagueofdowning/wiki/Interactive-Tables-Using-AngularJS).
+We used Bootstrap on the static webpages to make them look nice and clean on desktop and mobile. At the moment we are using the `bootstrap.min.css` template which is available online to format our pages. We will customize it further as the project goes on. The table pages listing all the static pages (such as [this page](http://leagueofdowning.link/champions)) were made using [AngularJS](https://github.com/RyFry/leagueofdowning/wiki/Interactive-Tables-Using-AngularJS).
 
 ## Setting paths
 If for any reason you get a pathing error about not being able to find your files, you want to edit the `settings.py` file which is located in the `leagueofdowning` directory. 
