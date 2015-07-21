@@ -100,6 +100,13 @@ One **very** important thing that is not covered all that well in the haystack A
 ##Why the `{% highlight %}` tag?
 There is (supposedly) another way to do highlighting with haystack. After completing a search query with the `SearchQuerySet`, it is supposed to be possible to get highlighted text by calling `.highlight()` on the search result; however, after doing some searching we concluded that this functionality is not possible with the simple search backend or the Whoosh backend, and (in our experience) does not work as intended with the ElasticSearch either. 
 
-Also, it supposed to be possible to `from haystack.utils import Highlighter`, instantiate a `Highlighter` object with the `query`, and then call `highlighter.highlight(my_text)`. We tried this as well, and got to results. Also, this feature (supposedly) does not work with the simple backend or Whoosh, either. 
+Also, it is supposed to be possible to do something like:
+```
+from haystack.utils import Highlighter
+
+highlighter = Highlighter(my_query)
+highlighter.highlight(my_text)
+```
+We tried this as well, to no avail. After some more searching, this feature apparently does not work with the simple backend or Whoosh, either. 
 
 As such, we personally recommend using the `{% highlight %}` tag whenever possible.
