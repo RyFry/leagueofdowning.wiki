@@ -109,4 +109,4 @@ highlighter.highlight(my_text)
 ```
 We tried this as well, to no avail. After some more searching, this feature apparently does not work with the simple backend or Whoosh, either. 
 
-As such, we personally recommend using the `{% highlight %}` tag whenever possible.
+As such, we personally recommend using the `{% highlight %}` tag whenever possible, since that worked nearly flawlessly.
